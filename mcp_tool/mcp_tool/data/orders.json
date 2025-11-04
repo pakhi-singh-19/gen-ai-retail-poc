@@ -1,0 +1,92 @@
+{
+    "1001": {
+        "order_id": "1001",
+        "order_amount": 54999.00,
+        "order_date": "2025-09-01T10:23:45",
+        "order_status": "Delivered",
+        "delivery_date": "2025-09-05T15:45:00",
+        "product_id": "MOB-001",
+        "product_short_description": "Samsung Galaxy S25 Ultra 256GB - Phantom Black"
+    },
+    "1002": {
+        "order_id": "1002",
+        "order_amount": 129999.00,
+        "order_date": "2025-09-03T14:10:22",
+        "order_status": "Out_For_Delivery",
+        "delivery_date": "2025-09-20T12:30:00",
+        "product_id": "TV-009",
+        "product_short_description": "Sony Bravia 65-inch 4K OLED Smart TV"
+    },
+    "1003": {
+        "order_id": "1003",
+        "order_amount": 35999.00,
+        "order_date": "2025-08-25T09:15:00",
+        "order_status": "Shipped",
+        "delivery_date": "2025-09-22T18:00:00",
+        "product_id": "LAP-003",
+        "product_short_description": "HP Pavilion 14 Laptop - Intel i5, 16GB RAM, 512GB SSD"
+    },
+    "1004": {
+        "order_id": "1004",
+        "order_amount": 6999.00,
+        "order_date": "2025-09-10T11:30:00",
+        "order_status": "Ordered",
+        "delivery_date": "",
+        "product_id": "HDP-021",
+        "product_short_description": "Seagate 2TB External Hard Drive USB 3.1"
+    },
+    "1005": {
+        "order_id": "1005",
+        "order_amount": 27999.00,
+        "order_date": "2025-09-07T16:05:11",
+        "order_status": "Cancelled",
+        "delivery_date": "",
+        "product_id": "TAB-010",
+        "product_short_description": "Apple iPad Air 11-inch Wi-Fi 128GB - Blue"
+    },
+    "1006": {
+        "order_id": "1006",
+        "order_amount": 4599.00,
+        "order_date": "2025-08-29T20:45:33",
+        "order_status": "Return_Requested",
+        "delivery_date": "2025-09-05T17:30:00",
+        "product_id": "EAR-015",
+        "product_short_description": "Sony WF-1000XM6 Noise Cancelling Earbuds"
+    },
+    "1007": {
+        "order_id": "1007",
+        "order_amount": 89999.00,
+        "order_date": "2025-09-02T13:25:40",
+        "order_status": "Refund_Processed",
+        "delivery_date": "2025-09-08T14:20:00",
+        "product_id": "DSK-008",
+        "product_short_description": "Apple iMac 24-inch M4 Chip 256GB SSD - Silver"
+    },
+    "1008": {
+        "order_id": "1008",
+        "order_amount": 1199.00,
+        "order_date": "2025-09-14T08:12:00",
+        "order_status": "Delivered",
+        "delivery_date": "2025-09-16T11:45:00",
+        "product_id": "CAB-101",
+        "product_short_description": "Anker USB-C to Lightning Fast Charging Cable (2m)"
+    },
+    "1009": {
+        "order_id": "1009",
+        "order_amount": 15999.00,
+        "order_date": "2025-09-12T19:50:15",
+        "order_status": "Processing",
+        "delivery_date": "",
+        "product_id": "WCH-004",
+        "product_short_description": "Samsung Galaxy Watch 7 LTE - Graphite"
+    },
+    "1010": {
+        "order_id": "1010",
+        "order_amount": 2499.00,
+        "order_date": "2025-09-05T07:55:20",
+        "order_status": "Shipped",
+        "delivery_date": "2025-09-21T10:00:00",
+        "product_id": "MSE-002",
+        "product_short_description": "Logitech MX Master 4 Wireless Mouse - Graphite"
+    }
+}

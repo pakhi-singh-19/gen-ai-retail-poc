@@ -1,0 +1,10 @@
+{
+    "dockerfile_lines": [],
+    "dependencies": [
+        "."
+    ],
+    "env": "./.env",
+    "graphs": {
+        "E-commerce Assistant": "./app/orchestrator.py:graph"
+    }
+}

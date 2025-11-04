@@ -1,0 +1,24 @@
+fastapi
+uvicorn
+
+# LangChain + Vertex AI
+langchain
+langchain-google-vertexai
+# google-cloud-aiplatform
+google-genai
+
+# LangGraph
+langgraph
+langgraph-cli[inmem]
+
+# Core LangChain utils
+pydantic
+langchain-core
+langchain-community
+langchain-text-splitters
+chromadb
+langchain_chroma
+
+# MCP support
+mcp[fastapi]
+langchain-mcp-adapters
